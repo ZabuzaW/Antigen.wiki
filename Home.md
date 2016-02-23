@@ -3,3 +3,6 @@ Launch **Antigen\abgabe\Programm\final\Antigen.ccgame** or compile it by launchi
 
 ![Starting Screen]( http://i.imgur.com/DISz0v1.jpg)
 ![User Interface]( http://i.imgur.com/63FslO7.jpg)
+
+# Requirement
+This project requires the game library **Microsoft XNA** to be installed.
